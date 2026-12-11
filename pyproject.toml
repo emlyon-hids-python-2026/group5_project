@@ -7,7 +7,15 @@ authors = [
     { name = "LINGXUANZHU", email = "lingxuan.zhu@edu.em-lyon.com" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "ruff>=0.17.7",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.68.0",
+]
 
 [project.scripts]
 group5-project-metrocarea = "group5_project_metrocarea:main"
